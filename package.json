@@ -12,12 +12,12 @@
     "lint": "biome lint --write"
   },
   "dependencies": {
-    "@auth/core": "0.37.0",
+    "@auth/core": "^0.41.3",
     "@base-ui-components/react": "^1.0.0-beta.0",
     "@clerk/tanstack-react-start": "^0.18.1",
     "@clerk/themes": "^2.2.52",
-    "@convex-dev/auth": "^0.0.87",
-    "@convex-dev/react-query": "^0.0.0-alpha.11",
+    "@convex-dev/auth": "^0.0.99",
+    "@convex-dev/react-query": "^0.1.0",
     "@radix-ui/react-accordion": "^1.2.11",
     "@radix-ui/react-alert-dialog": "^1.1.14",
     "@radix-ui/react-avatar": "^1.1.10",
@@ -38,10 +38,10 @@
     "@radix-ui/react-tooltip": "^1.2.7",
     "@tailwindcss/postcss": "^4.1.11",
     "@tanstack/react-query-devtools": "^5.81.5",
-    "@tanstack/react-router": "^1.122.0",
-    "@tanstack/react-router-devtools": "^1.122.0",
-    "@tanstack/react-router-with-query": "^1.122.0",
-    "@tanstack/react-start": "^1.122.0",
+    "@tanstack/react-router": "~1.122.0",
+    "@tanstack/react-router-devtools": "~1.122.0",
+    "@tanstack/react-router-with-query": "~1.122.0",
+    "@tanstack/react-start": "~1.122.0",
     "@vitejs/plugin-react": "^4.6.0",
     "arktype": "^2.1.20",
     "class-variance-authority": "^0.7.1",
@@ -69,7 +69,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.0.5",
-    "@tanstack/router-cli": "^1.122.0",
+    "@tanstack/router-cli": "~1.122.0",
     "@types/node": "^22.15.33",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
@@ -86,5 +86,10 @@
     "@clerk/shared",
     "@parcel/watcher",
     "@tailwindcss/oxide"
-  ]
+  ],
+  "overrides": {
+    "@tanstack/router-core": "~1.122.0",
+    "@tanstack/router-devtools-core": "~1.122.0",
+    "h3": "^1.15.11"
+  }
 }
